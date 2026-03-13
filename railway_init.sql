@@ -1,0 +1,3 @@
+-- Active: 1773309916928@@127.0.0.1@5432@kursach
+CREATE DATABASE kursach WITH TEMPLATE = template0 ENCODING = 'UTF8' LOCALE = 'en_US.UTF-8';
+CREATE SCHEMA railway;
